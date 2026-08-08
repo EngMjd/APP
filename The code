@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website⭐</title>
+<link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Majd Abdullah Alsharif</h1>
+        <p>Computer Engineer</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>  I am a Computer Engineering student who enjoys building robotics projects and learning new technologies. In my free time, I like solving problems,listening to music, and exploring creative ideas. I enjoy continuously improving my skills.🚀🎯</p>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+
+        <ul>
+            <li>Leadership Skills</li>
+            <li>Self-Learning</li>
+            <li>Technical Knowledge</li>
+
+        </ul>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+
+        <ul>
+            <li>GPS Tracking System 📍</li>
+            <li>ProSmart Irrigation System 🌱</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+
+        <p>Email:mjdabdullah16@gmail.com</p>
+        <p>GitHub:EngMjd</p>
+    </section>
+ <p>⭐Born to build something meaningful.⭐</p>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
